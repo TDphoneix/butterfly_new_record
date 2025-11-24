@@ -9,4 +9,4 @@ We found observation records for Small Banded Flat on both GBIF and Ifoundbutter
 
 <hr />
 
-All the historical and new records used for each of the butterflies are given in the file flat_rec_all.csv (records for Small banded Flat) and [ace_rec_all.csv](ace_rec_all.csv) (records for Banded Straw Ace)
+All the historical and new records used for each of the butterflies are given in the file [flat_rec_all.csv](flat_rec_all.csv) (records for Small banded Flat) and [ace_rec_all.csv](ace_rec_all.csv) (records for Banded Straw Ace)
